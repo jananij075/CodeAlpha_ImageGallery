@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive image gallery built with HTML, CSS and JavaScript.">
+  <title>Frame & Focus | Image Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Frame and Focus home"><span class="brand-mark">F.</span> frame<span>&focus</span></a>
+    <nav aria-label="Main navigation"><a href="#gallery">Gallery</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE COLLECTION OF BEAUTY</p>
+        <h1>See the world<br><em>in frames.</em></h1>
+        <p class="hero-text">A curated collection of moments, places and details worth pausing for.</p>
+        <a class="primary-link" href="#gallery">Explore gallery <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Sunlit mountain landscape"></div>
+      <div class="hero-note">VOL. 01 &nbsp; / &nbsp; VISUAL JOURNAL</div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Captured moments<span>.</span></h2></div>
+        <p class="section-description">Browse by mood, find a favourite, and open any frame to see it up close.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter images">
+          <button class="filter-btn active" data-filter="all">All <span>12</span></button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="architecture">Architecture</button>
+          <button class="filter-btn" data-filter="travel">Travel</button>
+        </div>
+        <p class="image-count" id="imageCount" aria-live="polite">12 photographs</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-card tall" data-category="nature" data-index="0" aria-label="Open mountain lake photograph">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900&q=85" alt="Mountain range reflected in a clear lake" loading="lazy"><span class="card-overlay"><span>01 / NATURE</span><strong>Still waters</strong></span>
+        </button>
+        <button class="gallery-card" data-category="architecture" data-index="1" aria-label="Open modern building photograph">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900&q=85" alt="Minimal white modern architecture" loading="lazy"><span class="card-overlay"><span>02 / ARCHITECTURE</span><strong>Quiet geometry</strong></span>
+        </button>
+        <button class="gallery-card" data-category="travel" data-index="2" aria-label="Open coastal town photograph">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900&q=85" alt="Colourful coastal village on a hillside" loading="lazy"><span class="card-overlay"><span>03 / TRAVEL</span><strong>By the coast</strong></span>
+        </button>
+        <button class="gallery-card" data-category="nature" data-index="3" aria-label="Open forest photograph">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900&q=85" alt="Sunlight filtering through a green forest" loading="lazy"><span class="card-overlay"><span>04 / NATURE</span><strong>Into the green</strong></span>
+        </button>
+        <button class="gallery-card" data-category="architecture" data-index="4" aria-label="Open architectural detail photograph">
+          <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900&q=85" alt="Architectural lines and glass facade" loading="lazy"><span class="card-overlay"><span>05 / ARCHITECTURE</span><strong>Lines & light</strong></span>
+        </button>
+        <button class="gallery-card tall" data-category="travel" data-index="5" aria-label="Open mountain road photograph">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&q=85" alt="Dramatic mountain peaks under a cloudy sky" loading="lazy"><span class="card-overlay"><span>06 / TRAVEL</span><strong>Above the clouds</strong></span>
+        </button>
+        <button class="gallery-card" data-category="nature" data-index="6" aria-label="Open ocean photograph">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=900&q=85" alt="Ocean waves rolling towards the shore" loading="lazy"><span class="card-overlay"><span>07 / NATURE</span><strong>Blue horizon</strong></span>
+        </button>
+        <button class="gallery-card" data-category="travel" data-index="7" aria-label="Open desert photograph">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=900&q=85" alt="Golden desert dunes" loading="lazy"><span class="card-overlay"><span>08 / TRAVEL</span><strong>Desert dreams</strong></span>
+        </button>
+        <button class="gallery-card" data-category="architecture" data-index="8" aria-label="Open city architecture photograph">
+          <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900&q=85" alt="Contemporary city building" loading="lazy"><span class="card-overlay"><span>09 / ARCHITECTURE</span><strong>Urban rhythm</strong></span>
+        </button>
+        <button class="gallery-card" data-category="nature" data-index="9" aria-label="Open flower photograph">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900&q=85" alt="Soft colourful flowers in a garden" loading="lazy"><span class="card-overlay"><span>10 / NATURE</span><strong>Small wonders</strong></span>
+        </button>
+        <button class="gallery-card" data-category="travel" data-index="10" aria-label="Open old street photograph">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900&q=85" alt="City street and skyline" loading="lazy"><span class="card-overlay"><span>11 / TRAVEL</span><strong>City stories</strong></span>
+        </button>
+        <button class="gallery-card" data-category="nature" data-index="11" aria-label="Open mountain valley photograph">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900&q=85" alt="Peaceful mountain valley and lake" loading="lazy"><span class="card-overlay"><span>12 / NATURE</span><strong>Into the wild</strong></span>
+        </button>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No photographs in this category yet.</p>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">MADE TO EXPLORE</p>
+      <h2>Every picture has<br>a <em>point of view.</em></h2>
+      <p>This responsive gallery is built with HTML, CSS and JavaScript. Select a category or open a photograph to explore the collection in lightbox view.</p>
+    </section>
+  </main>
+
+  <footer><span>FRAME & FOCUS</span><span>DESIGNED WITH CURIOSITY · 2026</span></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Close image viewer">×</button>
+    <button class="lightbox-arrow previous" id="prevImage" aria-label="Previous image">‹</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption><span id="lightboxCategory"></span><strong id="lightboxTitle"></strong><small id="lightboxCounter"></small></figcaption></figure>
+    <button class="lightbox-arrow next" id="nextImage" aria-label="Next image">›</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
